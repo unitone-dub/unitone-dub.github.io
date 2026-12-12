@@ -1,0 +1,24 @@
+name: publish
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch site
+        run: |
+          curl -sL -o site.zip https://unitone.surge.sh/unitone-site.zip
+          rm -rf docs
+          mkdir -p docs
+          unzip -q site.zip -d docs
+          rm -f site.zip
+      - name: commit
+        run: |
+          git config user.name unitone-dub
+          git config user.email lq33bc@mail.instinct.com
+          git add -A docs
+          git commit -m "publish site" || echo "nothing to commit"
+          git push
