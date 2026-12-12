@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "يونيتون — دبلجة مصرية",
+  "short_name": "يونيتون",
+  "description": "فريق دبلجة مصري أونلاين: الحلقات، استوديو «اسمع دبلجتك»، والتقديم للفريق.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/?app=1",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0b0b0f",
+  "theme_color": "#0b0b0f",
+  "categories": ["entertainment", "video"],
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    {
+      "name": "اسمع دبلجتك",
+      "short_name": "الاستوديو",
+      "url": "/studio/",
+      "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "انضم للفريق",
+      "short_name": "التقديم",
+      "url": "/#join"
+    }
+  ]
+}
