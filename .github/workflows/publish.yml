@@ -11,14 +11,17 @@ jobs:
       - name: fetch site
         run: |
           curl -sL -o site.zip https://unitone.surge.sh/unitone-site.zip
-          rm -rf docs
-          mkdir -p docs
-          unzip -q site.zip -d docs
+          rm -rf _site
+          mkdir -p _site
+          unzip -q site.zip -d _site
           rm -f site.zip
+          rsync -a _site/ ./
+          rm -rf _site
+          touch .nojekyll
       - name: commit
         run: |
           git config user.name unitone-dub
           git config user.email lq33bc@mail.instinct.com
-          git add -A docs
+          git add -A
           git commit -m "publish site" || echo "nothing to commit"
           git push
