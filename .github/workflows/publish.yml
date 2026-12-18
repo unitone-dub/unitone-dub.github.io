@@ -15,9 +15,10 @@ jobs:
           mkdir -p _site
           unzip -q site.zip -d _site
           rm -f site.zip
-          rsync -a _site/ ./
+          mkdir -p docs
+          rsync -a --delete _site/ docs/
           rm -rf _site
-          touch .nojekyll
+          touch docs/.nojekyll
       - name: commit
         run: |
           git config user.name unitone-dub
