@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: fetch site
         run: |
-          curl -sL -o site.zip https://unitone.surge.sh/unitone-site.zip
+          curl -sL -H 'Cache-Control: no-cache' -o site.zip "https://unitone.surge.sh/unitone-site.zip?v=${{ github.run_id }}"
           rm -rf _site
           mkdir -p _site
           unzip -q site.zip -d _site
