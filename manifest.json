@@ -1,0 +1,301 @@
+{
+  "source": "https://unitone-studio.pages.dev/",
+  "captured_utc": "2026-12-08T21:17:38Z",
+  "files": [
+    {
+      "original_url": "https://unitone-studio.pages.dev/app.js?v=40",
+      "final_url": "https://unitone-studio.pages.dev/app.js?v=40",
+      "path": "app.js",
+      "bytes": 13358,
+      "sha256": "d9c5955a4ca32b427a3f84bacc36a782c6748792cc0e44f1116d4150d9709f63",
+      "content_type": "application/javascript",
+      "previous_bytes": 13358,
+      "previous_sha256": "d9c5955a4ca32b427a3f84bacc36a782c6748792cc0e44f1116d4150d9709f63",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/ad-1.mp4",
+      "final_url": "https://unitone-studio.pages.dev/assets/ad-1.mp4",
+      "path": "assets/ad-1.mp4",
+      "bytes": 1823795,
+      "sha256": "b4194130df5ba3b752a29ff7e90bdcadc4c4e78150928a7f67f6483e89009fef",
+      "content_type": "video/mp4",
+      "previous_bytes": 1823795,
+      "previous_sha256": "b4194130df5ba3b752a29ff7e90bdcadc4c4e78150928a7f67f6483e89009fef",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/ad-2.mp4",
+      "final_url": "https://unitone-studio.pages.dev/assets/ad-2.mp4",
+      "path": "assets/ad-2.mp4",
+      "bytes": 4698393,
+      "sha256": "c253e6e3210a35311a09daaa7a008cdc8a784256ca8422f9eb7f4b53f3497a11",
+      "content_type": "video/mp4",
+      "previous_bytes": 4698393,
+      "previous_sha256": "c253e6e3210a35311a09daaa7a008cdc8a784256ca8422f9eb7f4b53f3497a11",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/apple-touch-icon.png",
+      "final_url": "https://unitone-studio.pages.dev/assets/apple-touch-icon.png",
+      "path": "assets/apple-touch-icon.png",
+      "bytes": 55965,
+      "sha256": "332fe0c229789e4a58b92f20b9c5ae0cfa55e1a3c0e9ee23121ad6f9f18c7aea",
+      "content_type": "image/png",
+      "previous_bytes": 55965,
+      "previous_sha256": "332fe0c229789e4a58b92f20b9c5ae0cfa55e1a3c0e9ee23121ad6f9f18c7aea",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/avatar-2x.webp?v=13",
+      "final_url": "https://unitone-studio.pages.dev/assets/avatar-2x.webp?v=13",
+      "path": "assets/avatar-2x.webp",
+      "bytes": 74938,
+      "sha256": "de34fe8001db7426a040f850c622b8f56fd575b7c6af9cbaea452aeff9e027e3",
+      "content_type": "image/webp",
+      "previous_bytes": 74938,
+      "previous_sha256": "de34fe8001db7426a040f850c622b8f56fd575b7c6af9cbaea452aeff9e027e3",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/avatar.webp?v=13",
+      "final_url": "https://unitone-studio.pages.dev/assets/avatar.webp?v=13",
+      "path": "assets/avatar.webp",
+      "bytes": 33812,
+      "sha256": "a79a851034d1388d50d91f2d09f3b6d0f51775945b6dac3737075135ab07ecd5",
+      "content_type": "image/webp",
+      "previous_bytes": 33812,
+      "previous_sha256": "a79a851034d1388d50d91f2d09f3b6d0f51775945b6dac3737075135ab07ecd5",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/banner.webp",
+      "final_url": "https://unitone-studio.pages.dev/assets/banner.webp",
+      "path": "assets/banner.webp",
+      "bytes": 77754,
+      "sha256": "c6cd4691c746d0b47d38a98527734345b9d4d688018f8b18ab2b8cb164c5dfb6",
+      "content_type": "image/webp",
+      "previous_bytes": 77754,
+      "previous_sha256": "c6cd4691c746d0b47d38a98527734345b9d4d688018f8b18ab2b8cb164c5dfb6",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/display.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/display.woff2",
+      "path": "assets/display.woff2",
+      "bytes": 12348,
+      "sha256": "9eccd028ae6abe71116f7ae42cb227bc64e465d56099ffd1275f12fdce597486",
+      "content_type": "font/woff2",
+      "previous_bytes": 12348,
+      "previous_sha256": "9eccd028ae6abe71116f7ae42cb227bc64e465d56099ffd1275f12fdce597486",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/favicon-192.png",
+      "final_url": "https://unitone-studio.pages.dev/assets/favicon-192.png",
+      "path": "assets/favicon-192.png",
+      "bytes": 62155,
+      "sha256": "b331bafcbff7fed1b966b54726b918e0e0bd736b2be439ee51da4766bab8be4f",
+      "content_type": "image/png",
+      "previous_bytes": 62155,
+      "previous_sha256": "b331bafcbff7fed1b966b54726b918e0e0bd736b2be439ee51da4766bab8be4f",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/favicon-32.png",
+      "final_url": "https://unitone-studio.pages.dev/assets/favicon-32.png",
+      "path": "assets/favicon-32.png",
+      "bytes": 3151,
+      "sha256": "f0e68e3d383130267af5dac427f18e92d304bc11bb1d1e28b5f1d0aefec26764",
+      "content_type": "image/png",
+      "previous_bytes": 3151,
+      "previous_sha256": "f0e68e3d383130267af5dac427f18e92d304bc11bb1d1e28b5f1d0aefec26764",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/baloo-bhaijaan-2-1.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/baloo-bhaijaan-2-1.woff2",
+      "path": "assets/fonts/baloo-bhaijaan-2-1.woff2",
+      "bytes": 38424,
+      "sha256": "643bd83b53ec8f25db2428e338673ddc85c345b976c449ccdad4d2b394f719e7",
+      "content_type": "font/woff2",
+      "previous_bytes": 38424,
+      "previous_sha256": "643bd83b53ec8f25db2428e338673ddc85c345b976c449ccdad4d2b394f719e7",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/baloo-bhaijaan-2-2.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/baloo-bhaijaan-2-2.woff2",
+      "path": "assets/fonts/baloo-bhaijaan-2-2.woff2",
+      "bytes": 9132,
+      "sha256": "bb6bc037150b00bc76df5fb2233acfd4bf86153d94a70d913a77df9c0551aa8e",
+      "content_type": "font/woff2",
+      "previous_bytes": 9132,
+      "previous_sha256": "bb6bc037150b00bc76df5fb2233acfd4bf86153d94a70d913a77df9c0551aa8e",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/baloo-bhaijaan-2-3.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/baloo-bhaijaan-2-3.woff2",
+      "path": "assets/fonts/baloo-bhaijaan-2-3.woff2",
+      "bytes": 30608,
+      "sha256": "7a9898f360d66d19f781fa577fbb402110aa9d52febcb7d98c29783ccd5ceecc",
+      "content_type": "font/woff2",
+      "previous_bytes": 30608,
+      "previous_sha256": "7a9898f360d66d19f781fa577fbb402110aa9d52febcb7d98c29783ccd5ceecc",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/baloo-bhaijaan-2-4.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/baloo-bhaijaan-2-4.woff2",
+      "path": "assets/fonts/baloo-bhaijaan-2-4.woff2",
+      "bytes": 34868,
+      "sha256": "332a4fc624d786925f03d480df6eb051aca5fb9f2a8f105f8300dcfac201425c",
+      "content_type": "font/woff2",
+      "previous_bytes": 34868,
+      "previous_sha256": "332a4fc624d786925f03d480df6eb051aca5fb9f2a8f105f8300dcfac201425c",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-10.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-10.woff2",
+      "path": "assets/fonts/tajawal-10.woff2",
+      "bytes": 9996,
+      "sha256": "de8f431c146ab1feb612cb7ced0842ae5c4e2f12067d13db0badeca73977200b",
+      "content_type": "font/woff2",
+      "previous_bytes": 9996,
+      "previous_sha256": "de8f431c146ab1feb612cb7ced0842ae5c4e2f12067d13db0badeca73977200b",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-11.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-11.woff2",
+      "path": "assets/fonts/tajawal-11.woff2",
+      "bytes": 9448,
+      "sha256": "5fa525682b4805d95c59943bc4405b993dc9e028fd93cb96f4b50911f3b428b7",
+      "content_type": "font/woff2",
+      "previous_bytes": 9448,
+      "previous_sha256": "5fa525682b4805d95c59943bc4405b993dc9e028fd93cb96f4b50911f3b428b7",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-12.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-12.woff2",
+      "path": "assets/fonts/tajawal-12.woff2",
+      "bytes": 10584,
+      "sha256": "00241262004f96088a827ad4c5d423dbbc0648224e1cd990e5e5ff8e912157c9",
+      "content_type": "font/woff2",
+      "previous_bytes": 10584,
+      "previous_sha256": "00241262004f96088a827ad4c5d423dbbc0648224e1cd990e5e5ff8e912157c9",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-5.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-5.woff2",
+      "path": "assets/fonts/tajawal-5.woff2",
+      "bytes": 8932,
+      "sha256": "6c9081fd00db08800850fa7d214593aa94992be5159e97557aa60197252cb95a",
+      "content_type": "font/woff2",
+      "previous_bytes": 8932,
+      "previous_sha256": "6c9081fd00db08800850fa7d214593aa94992be5159e97557aa60197252cb95a",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-6.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-6.woff2",
+      "path": "assets/fonts/tajawal-6.woff2",
+      "bytes": 10256,
+      "sha256": "b081f7bf790678b56a2c0502651d6873cbabc09e78fe40655df15f918b1e369b",
+      "content_type": "font/woff2",
+      "previous_bytes": 10256,
+      "previous_sha256": "b081f7bf790678b56a2c0502651d6873cbabc09e78fe40655df15f918b1e369b",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-7.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-7.woff2",
+      "path": "assets/fonts/tajawal-7.woff2",
+      "bytes": 8940,
+      "sha256": "4255019c1cd986f7cda7869df69baf72730d61304ae14baba4acfeb13085da54",
+      "content_type": "font/woff2",
+      "previous_bytes": 8940,
+      "previous_sha256": "4255019c1cd986f7cda7869df69baf72730d61304ae14baba4acfeb13085da54",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-8.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-8.woff2",
+      "path": "assets/fonts/tajawal-8.woff2",
+      "bytes": 9900,
+      "sha256": "9986de5db80ec050300f1cea25d651a5779ae62b91a39b5667ac23d0c7668cbb",
+      "content_type": "font/woff2",
+      "previous_bytes": 9900,
+      "previous_sha256": "9986de5db80ec050300f1cea25d651a5779ae62b91a39b5667ac23d0c7668cbb",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-9.woff2",
+      "final_url": "https://unitone-studio.pages.dev/assets/fonts/tajawal-9.woff2",
+      "path": "assets/fonts/tajawal-9.woff2",
+      "bytes": 9024,
+      "sha256": "fa5e72326681abee3a4952be582e1c2c2abb27932ef262610c078ce89541f919",
+      "content_type": "font/woff2",
+      "previous_bytes": 9024,
+      "previous_sha256": "fa5e72326681abee3a4952be582e1c2c2abb27932ef262610c078ce89541f919",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/logo.webp",
+      "final_url": "https://unitone-studio.pages.dev/assets/logo.webp",
+      "path": "assets/logo.webp",
+      "bytes": 65778,
+      "sha256": "1d9a1aae977ce16d881e09ef666f4e427155955fb3741aee2137a589842b0f3b",
+      "content_type": "image/webp",
+      "previous_bytes": 65778,
+      "previous_sha256": "1d9a1aae977ce16d881e09ef666f4e427155955fb3741aee2137a589842b0f3b",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/poster-1.jpg",
+      "final_url": "https://unitone-studio.pages.dev/assets/poster-1.jpg",
+      "path": "assets/poster-1.jpg",
+      "bytes": 34602,
+      "sha256": "e99e966785cb89cbf2435368943b686f17e119274d2860ab01b37005a8d58232",
+      "content_type": "image/jpeg",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/assets/poster-2.jpg",
+      "final_url": "https://unitone-studio.pages.dev/assets/poster-2.jpg",
+      "path": "assets/poster-2.jpg",
+      "bytes": 60920,
+      "sha256": "f2c84cb3a58e41a5c9dae5132797f6ad2a296a30f597ac57137ef3cf1ebf7a75",
+      "content_type": "image/jpeg",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/",
+      "final_url": "https://unitone-studio.pages.dev/",
+      "path": "index.html",
+      "bytes": 29849,
+      "sha256": "80e16668859c3d3715ad37839719408ae7fa00725c9acc0531dbb2176f02a5a4",
+      "content_type": "text/html; charset=utf-8",
+      "previous_bytes": 29849,
+      "previous_sha256": "80e16668859c3d3715ad37839719408ae7fa00725c9acc0531dbb2176f02a5a4",
+      "unchanged_since_first_capture": true
+    },
+    {
+      "original_url": "https://unitone-studio.pages.dev/styles.css?v=50",
+      "final_url": "https://unitone-studio.pages.dev/styles.css?v=50",
+      "path": "styles.css",
+      "bytes": 44719,
+      "sha256": "88cd653df6aec4d661f364dd25f680032024b2fb12ce9de39c2d59928dedbaa6",
+      "content_type": "text/css; charset=utf-8",
+      "previous_bytes": 44719,
+      "previous_sha256": "88cd653df6aec4d661f364dd25f680032024b2fb12ce9de39c2d59928dedbaa6",
+      "unchanged_since_first_capture": true
+    }
+  ],
+  "errors": [],
+  "note": "Only files served by the site origin and referenced/loaded by its page were included. Original versioned URLs are retained per file; local copies use the same URL path so they can be opened from index.html."
+}
